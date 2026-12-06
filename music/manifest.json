@@ -1,0 +1,16 @@
+{
+  "villa": {
+    "file": "villa.mp3",
+    "duration": 80.0,
+    "samples": 3528000,
+    "sr": 44100,
+    "size_kb": 1251.0
+  },
+  "lernen": {
+    "file": "lernen.mp3",
+    "duration": 75.7895,
+    "samples": 3342316,
+    "sr": 44100,
+    "size_kb": 1185.3
+  }
+}
